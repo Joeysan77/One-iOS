@@ -1,0 +1,12 @@
+export const buttons = [
+  { num: '1', text: '', initial: { scale: 0.5, x: -5, y: 30, opacity: 0 }, animate: { scale: [0.5, 1.1, 0.95, 1], x: [-20, 0, 2, 0], y: [20, -5, 2, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0 + 0.2 } } },
+  { num: '2', text: 'ABC', initial: { scale: 0.5, x: 0, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.1, 0.95, 1], x: [0, 0, 1, 0], y: [20, -6, 3, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.02 + 0.2 } } },
+  { num: '3', text: 'DEF', initial: { scale: 0.5, x: 5, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.12, 0.97, 1], x: [5, 0, -1, 0], y: [20, -5, 2, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.04 + 0.2 } } },
+  { num: '4', text: 'GHI', initial: { scale: 0.5, x: -5, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.1, 0.95, 1], x: [-5, 0, 2, 0], y: [20, -6, 2, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.06 + 0.2 } } },
+  { num: '5', text: 'JKL', initial: { scale: 0.5, x: 0, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.15, 1], x: [0, 0, 0], y: [20, -7, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.08 + 0.2 } } },
+  { num: '6', text: 'MNO', initial: { scale: 0.5, x: 5, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.1, 0.95, 1], x: [5, 0, -1, 0], y: [20, -5, 2, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.10 + 0.2 } } },
+  { num: '7', text: 'PQRS', initial: { scale: 0.5, x: -5, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.08, 0.97, 1], x: [-5, 0, 1, 0], y: [20, -4, 1, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.12 + 0.2 } } },
+  { num: '8', text: 'TUV', initial: { scale: 0.5, x: 0, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.1, 0.95, 1], x: [0, 0, 0], y: [20, -5, 2, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.14 + 0.2 } } },
+  { num: '9', text: 'WXYZ', initial: { scale: 0.5, x: 5, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.16, 1], x: [5, 0, -1], y: [20, -7, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.16 + 0.2 } } },
+  { num: '0', text: '', initial: { scale: 0.5, x: 0, y: 20, opacity: 0 }, animate: { scale: [0.5, 1.2, 1], x: [0, 0, 0], y: [-20, -8, 0], opacity: 1, transition: { duration: 0.5, ease: 'easeOut', delay: 0.18 + 0.2 } } }
+];
